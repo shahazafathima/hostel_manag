@@ -1,0 +1,2 @@
+selectedDays is not set or empty
+selectedDays is not set or empty
